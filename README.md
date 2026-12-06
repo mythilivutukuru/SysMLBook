@@ -81,7 +81,7 @@ Each assignment lives in its own folder with these files:
 
 | Assignment | Topic | Language |
 |------------|-------|----------|
-| [Gradient_Checpointing](./gradient_checkpointing) | Gradient Checkpointing | CUDA |
+| [Gradient_Checkpointing](./gradient_checkpointing) | Gradient Checkpointing | CUDA |
 
 ### Chapter 6: Distributed Training
 
