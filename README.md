@@ -4,7 +4,7 @@ Companion repository for the textbook **"Systems for Machine Learning"**.
 
 📖 [**Textbook**](https://www.cse.iitb.ac.in/~mythili/sysml/)
 
-Each assignment gives you hands-on practice with the concepts covered in the book. Work through them chapter by chapter alongside your reading. You can use free cloud GPUs on [kaggle.com](https://www.kaggle.com/) to solve this programming assignment. Instructions on how to use kaggle are in the first programming assignment below. You can also practice writing PyTorch and CUDA-based GPU code easily on [leetgpu.com](https://leetgpu.com/).
+Each assignment gives you hands-on practice with the concepts covered in the book. Work through them chapter by chapter alongside your reading. You can use free cloud GPUs on [kaggle.com](https://www.kaggle.com/) to solve these programming assignments. Instructions on how to use kaggle are in the first programming assignment below. You can also practice writing PyTorch and CUDA-based GPU code easily on [leetgpu.com](https://leetgpu.com/).
 
 ---
 
